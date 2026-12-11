@@ -1,0 +1,28 @@
+# Derleme çıktıları
+*.exe
+*.dll
+*.o
+*.obj
+*.pdb
+build/
+out/
+
+# Çalışma zamanı verileri
+**/sounds/*
+!**/sounds/.gitkeep
+group.txt
+master.txt
+node.txt
+*.log
+
+# Gömülü sistem araçları asla commit'lenmez
+cmd.exe
+*.bat.tmp
+
+# Editör / işletim sistemi
+.vscode/
+.idea/
+*.swp
+Thumbs.db
+desktop.ini
+.DS_Store
