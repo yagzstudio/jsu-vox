@@ -10,12 +10,27 @@ Ses çal · TTS ile konuştur · Medya tuşlarını gönder · Ekrana pencere ba
 ![C++](https://img.shields.io/badge/C%2B%2B-17-00599C?logo=cplusplus&logoColor=white)
 ![Bağımlılık](https://img.shields.io/badge/bağımlılık-yok-brightgreen)
 ![Lisans](https://img.shields.io/badge/lisans-MIT-green)
+[![Sürüm](https://img.shields.io/github/v/release/yagzstudio/jsu-vox?label=s%C3%BCr%C3%BCm)](https://github.com/yagzstudio/jsu-vox/releases)
 
-[Özellikler](#-özellikler) · [Sürümler](#-sürümler) · [Kurulum](#-kurulum) · [Kullanım](#-kullanım) · [HTTP API](#-http-api)
+[İndir](https://github.com/yagzstudio/jsu-vox/releases) · [Özellikler](#-özellikler) · [Sürümler](#-sürümler) · [Kurulum](#-kurulum) · [Kullanım](#-kullanım) · [HTTP API](#-http-api)
 
 </div>
 
 ![JSU-Vox v3 arayüzü](docs/screenshot.jpg)
+
+---
+
+## 📥 İndir
+
+Derlenmiş exe dosyaları [Releases](https://github.com/yagzstudio/jsu-vox/releases) sayfasında. Her sürüm tek dosya, kurulum gerektirmez.
+
+| Sürüm | Dosya | Ne yapar? |
+| :--- | :--- | :--- |
+| **v3.0.0** ⭐ | [`VoxV3.exe`](https://github.com/yagzstudio/jsu-vox/releases/download/v3.0.0/VoxV3.exe) | Tam sürüm: çoklu cihaz + sahne + TTS + popup + ses kilidi |
+| v2.0.0 | [`VoxV2.exe`](https://github.com/yagzstudio/jsu-vox/releases/download/v2.0.0/VoxV2.exe) | Çoklu cihaz: ağ keşfi, grup/IP hedefleme |
+| v1.0.0 | [`Vox.exe`](https://github.com/yagzstudio/jsu-vox/releases/download/v1.0.0/Vox.exe) | Tek cihaz: temel soundboard |
+
+> Windows ilk çalıştırmada "bilinmeyen yayıncı" uyarısı verirse *Ek bilgi → Yine de çalıştır* deyin. Exe'ler imzasızdır; şüpheniz varsa kaynaktan kendiniz derleyin.
 
 ---
 
