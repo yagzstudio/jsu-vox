@@ -1,3 +1,5 @@
+🇹🇷 **Türkçe** | 🇬🇧 [English](README.en.md)
+
 <div align="center">
 
 # 🔊 JSU-VOX
