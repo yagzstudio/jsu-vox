@@ -1,5 +1,6 @@
 # GitHub dil istatistiği ayarları (Linguist)
-# Üçüncü taraf tek dosyalık kütüphaneler proje kodu sayılmasın:
-# miniaudio saf C olduğu için repo "C" görünüyordu.
-httplib.h     linguist-vendored
-miniaudio.h   linguist-vendored
+# miniaudio saf C olduğu için 4 MB'lık başlık dosyası tüm istatistiği
+# "C" yapıyordu; proje C++ olduğundan bu dosyalar C++ sayılsın
+# ve üçüncü taraf (vendored) olarak işaretlensin.
+httplib.h     linguist-vendored linguist-language=C++
+miniaudio.h   linguist-vendored linguist-language=C++
