@@ -1,0 +1,5 @@
+# GitHub dil istatistiği ayarları (Linguist)
+# Üçüncü taraf tek dosyalık kütüphaneler proje kodu sayılmasın:
+# miniaudio saf C olduğu için repo "C" görünüyordu.
+httplib.h     linguist-vendored
+miniaudio.h   linguist-vendored
